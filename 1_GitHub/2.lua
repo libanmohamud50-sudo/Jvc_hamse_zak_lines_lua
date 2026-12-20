@@ -777,7 +777,7 @@ local MasterLoginUI = (function()
                 add(titleTag, 62, 14, 280, 26, 5)
 
                 local subTag = make("TextBlock", data.container)
-                subTag:SetText("JVC HAMSE CHEATS | VIP ACCESS")
+                subTag:SetText("@hamsecheatsvip | VIP ACCESS")
                 setTextStyle(subTag, 10, color(0.85, 0.85, 0.85, 0.9))
                 visibility(subTag, passive)
                 add(subTag, 63, 40, 280, 16, 5)
