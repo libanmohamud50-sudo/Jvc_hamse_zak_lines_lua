@@ -824,7 +824,7 @@ local MasterLoginUI = (function()
                 add(crown, 24, 10, 34, 34, 5)
 
                 local titleTag = make("TextBlock", data.container)
-                titleTag:SetText("VIP SYSTEM PORTAL")
+                titleTag:SetText("JVC HAMSE CHEATS")
                 setTextStyle(titleTag, 19, color(1.0, 0.86, 0.0, 1.0))
                 visibility(titleTag, passive)
                 add(titleTag, 62, 14, 280, 26, 5)
@@ -6300,7 +6300,7 @@ local function FeedbackSendFeedback(ScreenshotPath, Kills, Rating, SegmentLevel)
           .. "\240\159\134\148 PLAYER ID \226\158\156 %s\n"
           .. "\240\159\148\171 KILL \226\158\156 %d\n"
           .. "\240\159\143\134 PLAYER RANK \226\158\156 %s\n"
-          .. "\240\159\146\142 MAIN CHANNEL @JVC HAMSE CHEATS \240\159\146\128",
+          .. "\240\159\146\142 MAIN CHANNEL JVC HAMSE CHEATS \240\159\146\128",
           PlayerName, MaskedUid, Kills, RankName)
         local Encoded = FeedbackBase64Encode(ImageData)
         local Payload = string.gsub(Encoded, "+", "%%2B")
